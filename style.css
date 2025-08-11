@@ -1,0 +1,15 @@
+.my-slider {
+    background-color: #1A1626;
+    height: 550px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+     
+}
+
+
+
+.c-image {
+    height: 120px;
+    margin-bottom: 100px;
+}
